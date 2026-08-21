@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# RStudio
+.Rproj.user/
+
+# R history
+.Rhistory
+
+# R data files
+.RData
+.Ruserdata
